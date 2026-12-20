@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!googlela7ukFNpWHxawh4hCKy1XVPZe2JwsKKl8sQKuMPI-FY|googlefbZm4-rBevA2K6XAI94pZoSdIhSGMucyi5OhuolB_Sw).*)",
+      "destination": "https://gitiq.gitiq.workers.dev/$1",
+      "permanent": true
+    }
+  ]
+}
